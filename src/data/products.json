@@ -1,0 +1,106 @@
+[
+  {
+    "id": "1",
+    "title": "Premium Wireless Earbuds",
+    "description": "High-quality sound with long battery life. Perfect for everyday use.",
+    "price": 1200,
+    "discountedPrice": 850,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "gallery": [
+
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+  {
+    "id": "2",
+    "title": "Smart Watch Series 7",
+    "description": "Track your health and stay connected with this sleek smartwatch.",
+    "price": 3500,
+    "discountedPrice": 2900,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "gallery": [
+     
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+ 
+  {
+    "id": "6",
+    "title": "Premium Wireless Earbuds",
+    "description": "High-quality sound with long battery life. Perfect for everyday use.",
+    "price": 1200,
+    "discountedPrice": 850,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "gallery": [
+  
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+  {
+    "id": "7",
+    "title": "Smart Watch Series 7",
+    "description": "Track your health and stay connected with this sleek smartwatch.",
+    "price": 3500,
+    "discountedPrice": 2900,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "gallery": [
+      
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+   {
+    "id": "8",
+    "title": "Premium Wireless Earbuds",
+    "description": "High-quality sound with long battery life. Perfect for everyday use.",
+    "price": 1200,
+    "discountedPrice": 850,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+  {
+    "id": "9",
+    "title": "Smart Watch Series 7",
+    "description": "Track your health and stay connected with this sleek smartwatch.",
+    "price": 3500,
+    "discountedPrice": 2900,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+   {
+    "id": "10",
+    "title": "Premium Wireless Earbuds",
+    "description": "High-quality sound with long battery life. Perfect for everyday use.",
+    "price": 1200,
+    "discountedPrice": 850,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  },
+  {
+    "id": "11",
+    "title": "Smart Watch Series 7",
+    "description": "Track your health and stay connected with this sleek smartwatch.",
+    "price": 3500,
+    "discountedPrice": 2900,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80"
+    ],
+    "stockStatus": "In Stock"
+  }
+]

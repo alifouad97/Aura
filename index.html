@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Shop | Premium Electronics & Tech</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Netlify Forms Detection -->
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <select name="service"></select>
+      <textarea name="notes"></textarea>
+    </form>
+
+    <form name="orders" netlify hidden>
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="text" name="address" />
+      <input type="text" name="city" />
+      <input type="text" name="quantity" />
+      <input type="text" name="productId" />
+      <input type="text" name="productTitle" />
+      <textarea name="orderDetails"></textarea>
+      <input type="text" name="totalPrice" />
+    </form>
+  </body>
+</html>

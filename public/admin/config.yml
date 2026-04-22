@@ -1,0 +1,21 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "products"
+    label: "Products"
+    folder: "src/content/products"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "markdown" }
+      - { label: "Price (EGP)", name: "price", widget: "number" }
+      - { label: "Discounted Price (EGP)", name: "discountedPrice", widget: "number" }
+      - { label: "Featured Image", name: "image", widget: "image" }
+      - { label: "Gallery", name: "gallery", widget: "list", field: { label: "Image", name: "image", widget: "image" } }
+      - { label: "Stock Status", name: "stockStatus", widget: "select", options: ["In Stock", "Out of Stock", "Pre-order"] }
