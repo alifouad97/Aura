@@ -10,16 +10,7 @@
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
     
-    <!-- Netlify Forms Detection -->
-    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
-      <input type="text" name="name" />
-      <input type="tel" name="phone" />
-      <input type="email" name="email" />
-      <select name="service"></select>
-      <textarea name="notes"></textarea>
-    </form>
-
-    <form name="orders" netlify hidden>
+    <form name="orders" data-netlify="true" hidden>
       <input type="text" name="name" />
       <input type="tel" name="phone" />
       <input type="text" name="address" />
@@ -29,6 +20,16 @@
       <input type="text" name="productTitle" />
       <textarea name="orderDetails"></textarea>
       <input type="text" name="totalPrice" />
+      <input type="hidden" name="form-name" value="orders" />
+    </form>
+    
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <select name="service"></select>
+      <textarea name="notes"></textarea>
+      <input type="hidden" name="form-name" value="contact" />
     </form>
   </body>
 </html>
